@@ -29,7 +29,7 @@
 <section class="analytics-card">
 	<div class="recent-head">
 		<div><h2>Site activity</h2><p>Public page views · popular scholarships from the last 30 days</p></div>
-		<span class="privacy-label"><Eye size={13}/> Aggregate only</span>
+		<span class="privacy-label"><Eye size={13}/> Demo analytics</span>
 	</div>
 	{#if data.analyticsError}
 		<p class="analytics-warning">
@@ -58,7 +58,7 @@
 		</div>
 	</div>
 	<AdminViewsChart days={data.viewsByDay} />
-	<p class="privacy-note">Counts page views, not unique people. No visitor identity or IP address is saved.</p>
+	<p class="privacy-note">Simulated demo figures only. These numbers are not real visitor traffic and are not stored in the database.</p>
 	{/if}
 </section>
 
